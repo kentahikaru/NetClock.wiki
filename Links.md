@@ -1,0 +1,1 @@
+https://gitlab.com/caesar-lab/stm32f7-legacy-library
