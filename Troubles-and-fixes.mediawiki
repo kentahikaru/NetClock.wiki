@@ -2,12 +2,12 @@
 none.linux64_1.15.0.201708311556/tools/compiler/bin/arm-none-eabi-gdb: error while loading shared libraries: libncurses.so.5: cannot open shared object file: No such file or directory
 
 '''Fix''' <br>
-[[ Source | http://www.openstm32.org/forumthread3279 ]] <br>
-<pre>I have had the same issue and I just switched from the workbenchs arm-none-eabi-gdb to the one, that is installed on my Arch Linux system. 
+[[ http://www.openstm32.org/forumthread3279 | http://www.openstm32.org/forumthread3279 ]] <br>
+I have had the same issue and I just switched from the workbenchs arm-none-eabi-gdb to the one, that is installed on my Arch Linux system. 
 The one of my System: /usr/bin/arm-none-eabi-gdb (I’ve got that info with this command “which arm-none-eabi-gdb”)
 
 So i went in workbench into: Run->Debug Configurations->Debugger 
 There I’ve changed the GDB command from “${openstm32_compiler_path}/arm-none-eabi-gdb” to “/usr/bin/arm-none-eabi-gdb”
 Then the Debugging began to work.
-</pre>
+
 
